@@ -1987,6 +1987,8 @@ See [full report](polygon/Oxorio%20Lido%20on%20Polygon%20V2%2008-2022.pdf) for m
 ### Earlier voting script reviews
 
 - [06-2025 Statemind Dual Governance](#06-2025-statemind-dual-governance-deployment-and-voting-script-review) — `DGLaunchOmnibusMainnet.sol`
+- [08-2025 Statemind Dual Governance Escrow Fix](#08-2025-statemind-dual-governance-escrow-fix-review-and-deployment-validation) — `DGUpgradeOmnibusMainnet.sol`
+- [12-2025 MixBytes Lido V3](#12-2025-mixbytes-lido-v3-security-audit) — `V3VoteScript.sol` (reviewed for consistency with the governance proposal, outside the formal audit scope)
 - [07-2026 MixBytes Staking Router v3 Upgrade](#07-2026-mixbytes-staking-router-v3-upgrade-audit) — `UpgradeVoteScript.sol`
 
 ### 12-2026 MixBytes Lido Vote 2026-12-16 Security Audit
