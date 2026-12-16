@@ -1476,20 +1476,6 @@ A security consultation for the Lido Oracle v8.3.0 fix that excludes pending dep
 
 See [full report](Composable%20Security%20Lido%20Oracle%20V8_3_0%20Security%20Consultation%20Report.pdf) for more details.
 
-### 12-2026 MixBytes Lido Vote 2026-12-16 Security Audit
-
-Audited at commit [`6ef5a01`](https://github.com/lidofinance/depot/tree/6ef5a01cb77abe0cf245dd33f52e69eb7739d57f).
-
-MixBytes reviewed `Omnibus_2026_12_16.sol`, which builds the payload for Lido DAO's December 16, 2026 vote.
-
-- Total Issues: 0
-- Critical Issues: 0
-- High Issues: 0
-- Medium Issues: 0
-- Low Issues: 0
-
-See [full report](MixBytes%20Lido%20Vote%202026-12-16%20Security%20Audit%20Report%2012-2026.pdf) for more details.
-
 ## Lido Multichain audit reports
 
 ### 07-2022 Oxorio Lido L2 Smart Contracts Security Audit
@@ -1995,3 +1981,24 @@ Audited at commit [`6b18e23`](https://github.com/lidofinance/polygon-contracts/t
 - Info Issues: 93 (49 Fixed, 11 Acknowledged, 33 No Issue)
 
 See [full report](polygon/Oxorio%20Lido%20on%20Polygon%20V2%2008-2022.pdf) for more details.
+
+## Lido omnibus contract audit reports
+
+### Earlier voting script reviews
+
+- [06-2025 Statemind Dual Governance](#06-2025-statemind-dual-governance-deployment-and-voting-script-review) — `DGLaunchOmnibusMainnet.sol`
+- [07-2026 MixBytes Staking Router v3 Upgrade](#07-2026-mixbytes-staking-router-v3-upgrade-audit) — `UpgradeVoteScript.sol`
+
+### 12-2026 MixBytes Lido Vote 2026-12-16 Security Audit
+
+Audited at commit [`6ef5a01`](https://github.com/lidofinance/depot/tree/6ef5a01cb77abe0cf245dd33f52e69eb7739d57f).
+
+MixBytes reviewed `Omnibus_2026_12_16.sol`, which builds the payload for Lido DAO's December 16, 2026 vote.
+
+- Total Issues: 0
+- Critical Issues: 0
+- High Issues: 0
+- Medium Issues: 0
+- Low Issues: 0
+
+See [full report](votes/lido-vote-2026-12-16-mixbytes.pdf) for more details.
