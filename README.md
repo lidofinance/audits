@@ -1476,6 +1476,21 @@ A security consultation for the Lido Oracle v8.3.0 fix that excludes pending dep
 
 See [full report](Composable%20Security%20Lido%20Oracle%20V8_3_0%20Security%20Consultation%20Report.pdf) for more details.
 
+### 12-2026 Composable Security Lido Oracle v9 Security Audit
+
+Audited at commit [`17051a5`](https://github.com/lidofinance/lido-oracle/tree/17051a55fac4bc29e2eb823ef8e84a7094c60af3), retested at commit [`72c75f0`](https://github.com/lidofinance/lido-oracle/tree/72c75f056f0d64bb3c240485bfc2c1a741e2703c).
+
+A security review of the Lido Oracle v9 change set, which adds support for the Glamsterdam hardfork ([LIP-43](https://github.com/lidofinance/lido-improvement-proposals/blob/develop/LIPS/lip-43.md)), including a retest. The retest also covered the new Docker image build on Docker Hardened Images and the new log masking library. The review also verified that the published Docker image (manifest digest `sha256:4e7e472f527fa8312b5863279b44c25060d3842e6670d6ed6c3de3d8d92058cc`) matches the release commit [`f53ae61`](https://github.com/lidofinance/lido-oracle/tree/f53ae6161e4a34418132a4d714bf0b846c902c28). Previous [report for V8.3.0](#11-2026-composable-security-lido-oracle-v830-security-consultation).
+
+- Total Issues: 16 (9 Fixed, 7 Acknowledged)
+- Critical Issues: 0
+- High Issues: 0
+- Medium Issues: 0
+- Low Issues: 5 (2 Fixed, 3 Acknowledged)
+- Info Issues: 11 (7 Fixed, 4 Acknowledged)
+
+See [full report](Composable%20Security%20Lido%20Oracle%20V9%20Audit%20Report.pdf) for more details.
+
 ## Lido Multichain audit reports
 
 ### 07-2022 Oxorio Lido L2 Smart Contracts Security Audit
