@@ -1953,6 +1953,28 @@ An audit of the seven Easy Track EVMScript factories (and the Preseeder) that gi
 
 See [full report](lend/2026-11-10-mixbytes-lido-lend-easy-track-factories-audit-report.pdf) for more details.
 
+### 12-2026 MixBytes Lido Lend Trailing Oracle Security Audit
+
+Audited at commit [`f6fef88`](https://github.com/lidofinance/lend-markets/tree/f6fef884821e1f54797effee9465636427e7e309) (lend-markets).
+
+An audit of the Lido Lend collateral oracles `UsdyNavOracle`, `CentrifugeNavOracle` and `ChainlinkOracle` and their shared base `TrailingAnchorOracleBase`, which bounds source price movements with a trailing anchor.
+
+- Total Issues: 3 (1 Fixed, 2 Acknowledged)
+- Critical Issues: 0
+- High Issues: 0
+- Medium Issues: 1 (1 Acknowledged)
+- Low Issues: 2 (1 Fixed, 1 Acknowledged)
+
+See [full report](lend/2026-12-17-mixbytes-lido-lend-trailing-oracle-audit-report.pdf) for more details.
+
+### 12-2026 MixBytes Lido Lend deJAAA/deJTRSY Markets Deployment Verification
+
+Deployment verified against commits [`23416c4`](https://github.com/lidofinance/lend-markets/tree/23416c43c4038ea3c00a13d6203949c8f88905cc) (lend-markets), [`22501ac`](https://github.com/lidofinance/lend-markets/tree/22501aca2662453b02922d049b87dc24d27bdc14) (lend-markets, `CentrifugeNavOracle`) and [`97af4c3`](https://github.com/lidofinance/lend-irm/tree/97af4c39c51f1e023d8025319f34a1658036066c) (lend-irm). The USDC/deJAAA redeployment was re-verified at commit [`4307808`](https://github.com/lidofinance/lend-markets/tree/4307808c835faf757f8dc8c370447b8b72632dbe) (lend-markets).
+
+Mainnet deployment verification of the USDC/deJAAA and USDC/deJTRSY markets, covering bytecode equivalence of 14 deployed contracts to the [Cyfrin](#10-2026-cyfrin-lido-lend-security-audit) and [MixBytes](#12-2026-mixbytes-lido-lend-trailing-oracle-security-audit) audited code, initialization, market and oracle configuration, and access control.
+
+See [full report](lend/2026-12-18-mixbytes-lido-lend-dejaaa-dejtrsy-deployment-verification.pdf) for more details.
+
 ## Lido on Polygon PoS
 
 > [!WARNING]
