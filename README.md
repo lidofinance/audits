@@ -1476,6 +1476,20 @@ A security consultation for the Lido Oracle v8.3.0 fix that excludes pending dep
 
 See [full report](Composable%20Security%20Lido%20Oracle%20V8_3_0%20Security%20Consultation%20Report.pdf) for more details.
 
+### 12-2026 MixBytes Lido Wrapgate Security Audit
+
+Audited at commit [`3f1d05d`](https://github.com/lidofinance/defi-engineering-onchain-utils/tree/3f1d05d7928f23751153fed01f9b25ce58245d7a).
+
+A security review of Wrapgate, a utility that lets Easy Track stETH top-up motions deliver wstETH to recipients that cannot handle rebasing balances. The scope covers `Wrapgate.sol`, `WrapgateFactory.sol` and `AssetRecoverer.sol`. The report also includes mainnet deployment verification of `WrapgateFactory` and the first `Wrapgate` against the audited commit.
+
+- Total Issues: 0
+- Critical Issues: 0
+- High Issues: 0
+- Medium Issues: 0
+- Low Issues: 0
+
+See [full report](MixBytes%20Lido%20Wrapgate%20Security%20Audit%20Report%2012-2026.pdf) for more details.
+
 ## Lido Multichain audit reports
 
 ### 07-2022 Oxorio Lido L2 Smart Contracts Security Audit
