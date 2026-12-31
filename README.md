@@ -1476,6 +1476,20 @@ A security consultation for the Lido Oracle v8.3.0 fix that excludes pending dep
 
 See [full report](Composable%20Security%20Lido%20Oracle%20V8_3_0%20Security%20Consultation%20Report.pdf) for more details.
 
+### 12-2026 MixBytes Lido PQ Registration Security Audit
+
+Audited at commit [`c46001b`](https://github.com/lidofinance/core/tree/c46001b9683ae1148ceac1a7ac4f7d7db8f3212f).
+
+A security review of the LIP-46 contracts that let validators deposited through the Lido staking modules register post-quantum (leanXMSS) signing keys in the EIP-8483 registration contract: `PQRequestGateway`, `PQRegistrationAdapter`, `PQConsolidationAdapter`, and the related `WithdrawalVault` changes. The review also includes mainnet deployment verification of the new contracts and the `WithdrawalVault` implementation.
+
+- Total Issues: 10 (10 Acknowledged)
+- Critical Issues: 0
+- High Issues: 0
+- Medium Issues: 0
+- Low Issues: 10 (10 Acknowledged)
+
+See [full report](MixBytes%20Lido%20PQ%20Registration%20Security%20Audit%20Report%2012-2026.pdf) for more details.
+
 ## Lido Multichain audit reports
 
 ### 07-2022 Oxorio Lido L2 Smart Contracts Security Audit
