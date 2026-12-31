@@ -1490,6 +1490,20 @@ A security review of the LIP-46 contracts that let validators deposited through 
 
 See [full report](MixBytes%20Lido%20PQ%20Registration%20Security%20Audit%20Report%2012-2026.pdf) for more details.
 
+### 12-2026 MixBytes Lido Gloas Verifiers Security Audit
+
+Audited at commits [`e2a872f`](https://github.com/lidofinance/staking-modules/tree/e2a872f892124c37901c219384a1d21e623aae27) (staking-modules) and [`192c611`](https://github.com/lidofinance/core/tree/192c611415752250ead63e3db31273149b3cf737) (core).
+
+A security review of the consensus layer proof verifiers updated for the Gloas fork: `Verifier` and `CuratedVerifier` with their SSZ and GIndex libraries in staking-modules, and `CLProofVerifier`, `CLValidatorVerifier`, `ValidatorExitDelayVerifier` and the related changes to `TopUpGateway`, `ConsolidationGateway`, `ConsolidationBus` and `PredepositGuarantee` in core. The update adapts the proof paths to the progressive containers of EIP-7688 and to EIP-7732, which removes the execution payload from the beacon block. The review also includes mainnet deployment verification of the new contracts and of the redeployed `WithdrawalVault` and `LidoLocator` implementations.
+
+- Total Issues: 3 (1 Fixed, 2 Acknowledged)
+- Critical Issues: 0
+- High Issues: 0
+- Medium Issues: 1 (1 Acknowledged)
+- Low Issues: 2 (1 Fixed, 1 Acknowledged)
+
+See [full report](MixBytes%20Lido%20Gloas%20Verifiers%20Security%20Audit%20Report%2012-2026.pdf) for more details.
+
 ## Lido Multichain audit reports
 
 ### 07-2022 Oxorio Lido L2 Smart Contracts Security Audit
