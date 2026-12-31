@@ -1476,6 +1476,34 @@ A security consultation for the Lido Oracle v8.3.0 fix that excludes pending dep
 
 See [full report](Composable%20Security%20Lido%20Oracle%20V8_3_0%20Security%20Consultation%20Report.pdf) for more details.
 
+### 12-2026 MixBytes Lido PQ Registration Security Audit
+
+Audited at commit [`c46001b`](https://github.com/lidofinance/core/tree/c46001b9683ae1148ceac1a7ac4f7d7db8f3212f).
+
+A security review of the LIP-46 contracts that let validators deposited through the Lido staking modules register post-quantum (leanXMSS) signing keys in the EIP-8483 registration contract: `PQRequestGateway`, `PQRegistrationAdapter`, `PQConsolidationAdapter`, and the related `WithdrawalVault` changes. The review also includes mainnet deployment verification of the new contracts and the `WithdrawalVault` implementation.
+
+- Total Issues: 10 (10 Acknowledged)
+- Critical Issues: 0
+- High Issues: 0
+- Medium Issues: 0
+- Low Issues: 10 (10 Acknowledged)
+
+See [full report](MixBytes%20Lido%20PQ%20Registration%20Security%20Audit%20Report%2012-2026.pdf) for more details.
+
+### 12-2026 MixBytes Lido Gloas Verifiers Security Audit
+
+Audited at commits [`e2a872f`](https://github.com/lidofinance/staking-modules/tree/e2a872f892124c37901c219384a1d21e623aae27) (staking-modules) and [`192c611`](https://github.com/lidofinance/core/tree/192c611415752250ead63e3db31273149b3cf737) (core).
+
+A security review of the consensus layer proof verifiers updated for the Gloas fork: `Verifier` and `CuratedVerifier` with their SSZ and GIndex libraries in staking-modules, and `CLProofVerifier`, `CLValidatorVerifier`, `ValidatorExitDelayVerifier` and the related changes to `TopUpGateway`, `ConsolidationGateway`, `ConsolidationBus` and `PredepositGuarantee` in core. The update adapts the proof paths to the progressive containers of EIP-7688 and to EIP-7732, which removes the execution payload from the beacon block. The review also includes mainnet deployment verification of the new contracts and of the redeployed `WithdrawalVault` and `LidoLocator` implementations.
+
+- Total Issues: 3 (1 Fixed, 2 Acknowledged)
+- Critical Issues: 0
+- High Issues: 0
+- Medium Issues: 1 (1 Acknowledged)
+- Low Issues: 2 (1 Fixed, 1 Acknowledged)
+
+See [full report](MixBytes%20Lido%20Gloas%20Verifiers%20Security%20Audit%20Report%2012-2026.pdf) for more details.
+
 ### 12-2026 Composable Security Lido Oracle v9 Security Audit
 
 Audited at commit [`17051a5`](https://github.com/lidofinance/lido-oracle/tree/17051a55fac4bc29e2eb823ef8e84a7094c60af3), retested at commit [`72c75f0`](https://github.com/lidofinance/lido-oracle/tree/72c75f056f0d64bb3c240485bfc2c1a741e2703c).
