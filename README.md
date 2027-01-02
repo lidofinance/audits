@@ -1510,11 +1510,11 @@ Audited at commit [`17051a5`](https://github.com/lidofinance/lido-oracle/tree/17
 
 A security review of the Lido Oracle v9 change set, which adds support for the Glamsterdam hardfork ([LIP-43](https://github.com/lidofinance/lido-improvement-proposals/blob/develop/LIPS/lip-43.md)), including a retest. The retest also covered the new Docker image build on Docker Hardened Images and the new log masking library. The review also verified that the published Docker image (manifest digest `sha256:4e7e472f527fa8312b5863279b44c25060d3842e6670d6ed6c3de3d8d92058cc`) matches the release commit [`f53ae61`](https://github.com/lidofinance/lido-oracle/tree/f53ae6161e4a34418132a4d714bf0b846c902c28). Previous [report for V8.3.0](#11-2026-composable-security-lido-oracle-v830-security-consultation).
 
-- Total Issues: 16 (10 Fixed, 6 Acknowledged)
+- Total Issues: 17 (10 Fixed, 7 Acknowledged)
 - Critical Issues: 0
 - High Issues: 0
 - Medium Issues: 0
-- Low Issues: 5 (2 Fixed, 3 Acknowledged)
+- Low Issues: 6 (2 Fixed, 4 Acknowledged)
 - Info Issues: 11 (8 Fixed, 3 Acknowledged)
 
 See [full report](Composable%20Security%20Lido%20Oracle%20V9%20Audit%20Report.pdf) for more details.
